@@ -1,16 +1,21 @@
-## Hi there 👋
+# Howdy, I'm Lynx547 🧩
 
-<!--
-**Lynx547/Lynx547** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker who is never far from piano
 
-Here are some ideas to get you started:
+**Toolbox:** Python & SQL, Java & Kotlin, Python & Django, Zig, JavaScript, TypeScript, Rust
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Into films
+- Usually outside when the weather cooperates
+
+### Off the clock
+
+- ⚡ I still keep a TODO.txt.
+
+### Who am I
+
+- 🌱 Learning Vietnamese and Bulgarian
+- 🔭 Currently building a small CLI tool
+
+_Cheers!_
